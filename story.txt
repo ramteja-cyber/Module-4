@@ -1,6 +1,6 @@
 The boy is playing in the garden.
 A bird is flying in the sky.
-Today is a sunny day.
+Today is a sunny day
 Python is easy to learn and fun.
 An apple a day keeps the doctor away.
 The sun rises in the east.
